@@ -32,7 +32,7 @@ Technical Skills
 Projects
 
 - Personal Finance Tracker – Python, Tkinter, MySQL
-- Smart Voting System -
+- Smart Voting System - PHP,MySQL,Apache
 
 Education
 
