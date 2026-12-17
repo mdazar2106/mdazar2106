@@ -32,8 +32,7 @@ Technical Skills
 Projects
 
 - Personal Finance Tracker – Python, Tkinter, MySQL
-- Secure Password Vault – Python, MySQL
-- Student Dropout Prediction System – Python, Machine Learning
+- Smart Voting System -
 
 Education
 
